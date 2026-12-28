@@ -1,7 +1,7 @@
 -- Theme loader for this Neovim config.
--- "Jamaica", "Jamaica Light", "Creativity", "Borland", and "Francula" are
--- hand-built themes for this config. The remaining 13 palettes are adapted
--- from Codigrate's free themes; see LICENSE-codigrate.
+-- "Jamaica", "Jamaica Light", "Creativity", "Borland", "Francula", "Vespers",
+-- "Sweet Pea", and "Felce" are hand-built themes for this config. The remaining
+-- 13 palettes are adapted from Codigrate's free themes; see LICENSE-codigrate.
 
 local themes = require("themes.palettes")
 
@@ -13,6 +13,9 @@ local ORDER = {
   "creativity",
   "jamaica",
   "jamaica-light",
+  "vespers",
+  "sweet-pea",
+  "felce",
   "aurora-borealis",
   "autumn",
   "everest",

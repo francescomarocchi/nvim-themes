@@ -1,7 +1,7 @@
 # Neovim config
 
 A personal [LazyVim](https://github.com/LazyVim/LazyVim) configuration with a
-custom collection of 18 colorschemes, matching lualine themes, and a `:Themes`
+custom collection of 21 colorschemes, matching lualine themes, and a `:Themes`
 picker.
 
 ## Install on another machine
@@ -31,9 +31,10 @@ The active default colorscheme is `francula`.
 `:Themes <name>` to switch directly, or use the standard `:colorscheme <name>`.
 Every theme has a matching lualine theme with the same name.
 
-Five themes are original to this config: `francula`, `borland`, `creativity`,
-`jamaica`, and `jamaica-light`. The other 13 are adapted from Codigrate's free
-themes and are listed under [Adapted themes](#adapted-themes).
+Eight themes are original to this config: `francula`, `borland`, `creativity`,
+`jamaica`, `jamaica-light`, `vespers`, `sweet-pea`, and `felce`. The other 13
+are adapted from Codigrate's free themes and are listed under
+[Adapted themes](#adapted-themes).
 
 ### Francula
 
@@ -138,6 +139,104 @@ links stay seafoam `#0F766E`.
 Switch with `:Themes jamaica` or `:Themes jamaica-light` (or `:colorscheme`).
 The matching lualine themes are `jamaica` and `jamaica-light`.
 
+### Vespers
+
+**Vespers** is the twilight office in an illuminated manuscript: a mid-tone
+theme, neither the glare of day nor the dark of night. Its ground `#CBB9A0` is
+aged ivory stone with relative luminance `0.499` — halfway between black and
+white — read with espresso-brown ink. The loader marks it `kind = "light"`
+because the ground is ivory rather than umber.
+
+- **Ivory `#CBB9A0` / `#DFD0B8`** — the vellum ground, raised panels, and
+  floating windows, with warm ink `#211510` / `#2F2019` for variables,
+  operators, punctuation, and body text.
+- **Crimson `#7D1823`** — the rubrics: keywords, headings, tags, preprocessor
+  directives, variable specials, floats, directories, incremental search, and
+  lualine Normal. Errors and Replace use the deeper wine `#6B1420`.
+- **Old gold `#D8B860` / `#5C3F0C`** — gold-leaf fills for Visual, current
+  search, and matched brackets (always with dark ink); dark-gold ochre text for
+  functions, methods, constructors, attributes, decorators, escapes, and
+  regexes. Numbers, booleans, constants, and enums use burnt umber/sienna
+  `#69321F`.
+- **Brown `#5A3A25` / `#52321F`** — strings, properties, and parameters in
+  leather and deep brown; comments use sepia `#574334` italic.
+- **Deep walnut `#4F1822`** — the status block with ivory `#F8EDD9` text;
+  pale ivory panels `#D2C0A6` / `#D9C8AE`; selected menu rows `#E7D6BA`.
+- **Supporting jewel tones** — a restrained stained-glass slate blue `#2F4860`
+  for info, links, and Command mode; antique olive `#364524` for success, git
+  additions, and Insert mode.
+
+Lualine reads like the office: crimson Normal, olive Insert, bright gold Visual,
+wine Replace, slate-blue Command, crimson Terminal. Switch with
+`:Themes vespers` or `:colorscheme vespers`; the matching lualine theme is
+`vespers`.
+
+### Sweet Pea
+
+**Sweet Pea** is a bedtime-storybook nature theme: a dusky pea-green ground,
+butter-yellow ink, strawberry-red accents, cocoa browns, and clean-sky azure.
+The ground is a muted twilight pea `#42593A` rather than bright lime, so the
+pastels stay soft yet readable; the engine marks it `kind = "dark"`.
+
+- **Pea green `#42593A`** — editor and night-meadow ground; deeper moss panels
+  `#3C5236` / `#364B31`, floats `#354A30`, soft sage borders `#6F8A68`.
+  Visual and selected rows sink to deep leaf `#2F432C` / `#33482E`.
+- **Butter yellow `#FFF3BE` / `#FFE9A3`** — body text, variables, cursor,
+  active line number, active tab (`#FFE9A3`), current search, and lualine
+  Visual. Functions, methods, constructors, and emphasis use pale buttercream
+  `#FFF7D6`.
+- **Strawberry red `#FFB8B0`** — keywords, headings, tags, preprocessor
+  directives, floats, directories, incremental search, and lualine Normal;
+  deeper berry `#8F3F4B` carries Replace and errors (diagnostic ink `#FFC0B8`).
+- **Cocoa, rose, and apricot** — strings `#E8C6A6`, properties `#EAC0A2`,
+  parameters `#EAC1A6`, comments `#E6C3B2` italic, numbers/booleans/constants
+  `#FFD8A0`, attributes `#FFD8A8`, and a warm berry-brown status block
+  `#4E3034` with buttercream `#FFF6DC` text.
+- **Clean-sky azure `#A8D8EA` / `#98D5E8`** — types, links, info, matched
+  brackets (azure fill with deep `#263A30` text), and Command mode. Search
+  uses a deeper twilight azure `#315565` with cream text.
+- **Pistachio mint `#B8E0B4` / deep pine `#344C3A`** — success, git additions,
+  diff-add, and Insert mode.
+
+Lualine goes strawberry Normal, pistachio Insert, butter-yellow Visual, berry
+Replace, sky-blue Command, strawberry Terminal. Switch with `:Themes sweet-pea`
+or `:colorscheme sweet-pea`; the matching lualine theme is `sweet-pea`.
+
+### Felce
+
+**Felce** (Italian for "fern") is a moonlit fernery made entirely of green
+tones. Its ground `#3B5034` is Sweet Pea's `#42593A` darkened by about 10% in
+RGB, and every colour is green-dominant with hues between roughly 74° and 166°
+— no red, yellow, azure, or brown.
+
+- **Pea/fern ground `#3B5034`** — editor; deeper moss panels `#354A30` /
+  `#30432B`, floats `#2F422A`, sage borders `#64845F`; Visual and selected
+  rows sink to deep leaf `#2C4028`.
+- **Pale fern ink `#DDF2CC` / `#D3EBC3`** — body text, variables, line numbers;
+  functions, methods, constructors, and emphasis use paler fern-cream
+  `#E6F6D8`; operators are `#C4DDB9` and punctuation `#A8C6A2`.
+- **Mint-fern `#BDE8A8` / `#C8EFB4`** — keywords, headings, tags, preprocessor
+  directives, floats, directories, incremental search, menu matches, and
+  lualine Normal; deeper pine `#263D2E` carries Replace and errors (diagnostic
+  ink `#E8F8D0`).
+- **Lime new growth `#CDE8A0` / `#CDE69E`** — numbers, booleans, constants,
+  enums, cursor, active line number, active tab, current search, and lualine
+  Visual; escapes, regexes, decorators, and attributes use nearby green-lime
+  tints `#C8E6A0` / `#C8E6A6`.
+- **Sage and moss `#ACCFA1` / `#B2D2A6` / `#9FC496`** — strings and literals
+  `#ACCFA1`, properties `#B2D2A6`, parameters `#9FC496`; comments use soft sage
+  `#A6C4A2` italic and doc comments `#B4CEAE`.
+- **Celadon `#9AD8BE`** — types, links, info, matched brackets (celadon fill
+  with deep `#223423` text), and Command mode. Search uses deep teal-green
+  `#2C4A3F` with pale fern text `#DDF2CC`.
+- **Deep pine and pale pistachio** — status block `#263A2B` with `#DDF2CC`
+  text, success `#BDE8A8` on `#2F4830`; Insert mode uses pale pistachio
+  `#D8F0C2`.
+
+Lualine goes mint Normal, pale-pistachio Insert, lime Visual, deep-pine Replace,
+celadon Command, mint Terminal. Switch with `:Themes felce` or
+`:colorscheme felce`; the matching lualine theme is `felce`.
+
 ### Adapted themes
 
 Thirteen palettes are adapted from the free Codigrate themes (Zed and VS Code
@@ -150,10 +249,14 @@ plain colorscheme names and matching lualine themes:
 
 ### Credits and license
 
-The custom theme loader and the five original themes (`francula`, `borland`,
-`creativity`, `jamaica`, `jamaica-light`) are maintained in this config. The
-13 adapted palettes are from Codigrate's free themes under the MIT license in
-`lua/themes/LICENSE-codigrate`. The LazyVim starter license is in `LICENSE`.
+The custom theme loader and the eight original themes (`francula`, `borland`,
+`creativity`, `jamaica`, `jamaica-light`, `vespers`, `sweet-pea`, `felce`) are
+maintained in this config. The 13 adapted palettes are from Codigrate's free
+themes under the MIT license in `lua/themes/LICENSE-codigrate`. The LazyVim
+starter license is in `LICENSE`.
 
 Pre-theme snapshots of this config live in `~/.local/share/nvim/snapshots/`
-(for example `nvim-config-before-jamaica-20261228-101657.tar.gz`).
+(for example `nvim-config-before-jamaica-20261228-101657.tar.gz`,
+`nvim-config-before-vespers-20261228-114143.tar.gz`,
+`nvim-config-before-sweet-pea-20261228-124607.tar.gz`, and
+`nvim-config-before-felce-20261228-141426.tar.gz`).
