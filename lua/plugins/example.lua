@@ -37,30 +37,8 @@ return {
     },
   },
   {
-    "yetone/avante.nvim",
-    event = "VeryLazy",
-    lazy = false,
-    version = false,
-    opts = {
-      -- your custom config
-    },
-    build = "make",
-    dependencies = {
-      "stevearc/dressing.nvim",
-      "nvim-lua/plenary.nvim",
-      "MunifTanjim/nui.nvim",
-      "hrsh7th/nvim-cmp",
-      "nvim-tree/nvim-web-devicons",
-      {
-        -- These two are required for command parsing and logging:
-        "ColinKennedy/mega.cmdparse",
-        dependencies = { "ColinKennedy/mega.logging" },
-      },
-    },
-  },
-  {
     "olivercederborg/poimandres.nvim",
-    lazy = false,
+    lazy = true,
     priority = 1000,
     opts = {
       -- optional customization parameters:
