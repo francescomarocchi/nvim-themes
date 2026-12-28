@@ -5,3 +5,5 @@
 local opt = vim.opt
 
 opt.relativenumber = false
+
+vim.g.lazyvim_lua_lsp = "emmylua_ls"

@@ -25,6 +25,35 @@ git -C ~/.config/nvim pull
 
 The active default colorscheme is `francula`.
 
+## Editor features
+
+- **Angular inline templates** — the `angular` Treesitter parser is installed
+  via `lua/plugins/angular.lua`, and `queries/typescript/injections.scm` extends
+  nvim-treesitter's injections so both backtick and short quoted
+  `@Component({ template: ... })` templates get Angular/HTML highlighting
+  (control flow `@if`/`@for`, bindings, interpolations, tags, attributes).
+  The vtsls `textDocument/documentHighlight` handler also drops the spurious
+  highlight covering the whole inline template while keeping normal symbol
+  references, so editing no longer paints the whole backtick block.
+- **Tailwind class sorting** — `lua/config/tailwind_sort.lua` runs on
+  `BufWritePre`. It locates class lists with Treesitter
+  (`queries/angular/tailwind.scm`, `queries/html/tailwind.scm`) and CSS
+  `@apply`, then calls the attached `tailwindcss-language-server` sort request
+  (`@/tailwindCSS/sortSelection`, the same engine as VS Code). It covers
+  Angular inline and external templates, HTML, and CSS `@apply`; class lists
+  containing `{{ }}` / `${}` / EJS-style expressions are left untouched. Run
+  `:TailwindSort` to sort the current buffer manually. Requires a Tailwind
+  project with the `tailwindcss` LSP attached.
+- **CSS color previews** — `catgoose/nvim-colorizer.lua` paints VS Code-style
+  swatches behind color values in CSS/SCSS/Sass/Less/PostCSS, HTML, Vue,
+  Svelte, Astro, and JS/TS buffers (including Angular inline `styles`). It
+  recognizes hex, rgb/rgba, hsl/hsla, oklch, `var()` (resolved against
+  same-buffer definitions and `@import`s), and CSS named colors. In JS/TS
+  buffers named colors are previewed only on CSS-declaration lines (for example
+  `color: red;` inside inline styles), so identifiers such as `red` or strings
+  like `"tomato"` are not painted. Toggle the current buffer with
+  `:ColorizerToggle`.
+
 ## Themes
 
 `francula` is the active default. Run `:Themes` to open the picker,

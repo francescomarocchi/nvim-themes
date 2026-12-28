@@ -6,3 +6,6 @@
 --
 -- Or remove existing autocmds by their group name (which is prefixed with `lazyvim_` for the defaults)
 -- e.g. vim.api.nvim_del_augroup_by_name("lazyvim_wrap_spell")
+
+-- Sort Tailwind CSS class lists on save (Angular/HTML templates and CSS @apply).
+require("config.tailwind_sort").setup()
